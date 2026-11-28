@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abishek Suresh — MBA Candidate, Yale School of Management</title>
+  <meta name="description" content="Abishek Suresh is an MBA candidate at the Yale School of Management with six years of experience in fraud analytics at Navy Federal Credit Union and risk &amp; technology consulting at EY, focused on strategy &amp; operations and product management in fintech." />
+  <meta property="og:title" content="Abishek Suresh" />
+  <meta property="og:description" content="MBA Candidate at Yale SOM. Previously business intelligence at Navy Federal Credit Union and technology consulting at EY." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script>
+    // Set theme before paint to avoid a flash
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-7"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 0 1 0 4h-4M9.5 12h4.5a2 2 0 0 1 0 4H9.5M9.5 8v8M11 6.5V8M11 16v1.5M13 6.5V8M13 16v1.5"/></symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9.5v5M21 9.5v5M6 12h12"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 12 0v1M16 3.13a4 4 0 0 1 0 7.75M22 21v-1a6 6 0 0 0-4-5.65"/></symbol>
+  </svg>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="Abishek Suresh — back to top">AS<span>.</span></a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Toolkit</a>
+        <a href="#beyond">Beyond Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light and dark mode">
+          <svg class="i icon-sun"><use href="#i-sun"/></svg>
+          <svg class="i icon-moon"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span>MBA Candidate · Yale School of Management</p>
+          <h1 class="hero__title reveal" style="--d:80ms">Abishek<br /><span class="serif gradient-text">Suresh</span></h1>
+          <p class="hero__lede reveal" style="--d:160ms">
+            I turn complex data into clear decisions. I've spent six years in fraud analytics at
+            <strong>Navy Federal Credit Union</strong> and risk &amp; technology consulting at <strong>EY</strong>.
+            Now at Yale, I'm focused on <strong>strategy &amp; operations</strong> and <strong>product management</strong> in fintech.
+          </p>
+          <div class="hero__ctas reveal" style="--d:240ms">
+            <a href="#contact" class="btn btn--primary">
+              Get in touch
+              <svg class="i"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="assets/Abishek_Suresh_Resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener">
+              View résumé
+              <svg class="i"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__portrait reveal" style="--d:200ms">
+          <div class="portrait">
+            <span class="portrait__initials serif">AS</span>
+            <img src="assets/headshot.webp" alt="Portrait of Abishek Suresh" width="800" height="800" onerror="this.remove()" />
+          </div>
+          <div class="float-badge float-badge--top">
+            <svg class="i"><use href="#i-cap"/></svg>
+            Yale SOM · MBA ’28
+          </div>
+          <div class="float-badge float-badge--bottom">
+            <svg class="i"><use href="#i-pin"/></svg>
+            New Haven, CT
+          </div>
+        </div>
+      </div>
+
+      <a href="#stats" class="scroll-cue" aria-label="Scroll down">
+        <span class="scroll-cue__mouse"><span></span></span>
+      </a>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="container" id="stats" aria-label="Highlights">
+      <div class="stats reveal">
+        <div class="stat">
+          <span class="stat__num" data-count="4" data-prefix="$" data-suffix="B+">$4B+</span>
+          <span class="stat__label">in annual card exposure covered by my fraud reporting</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="1" data-suffix="M+">1M+</span>
+          <span class="stat__label">credit &amp; debit fraud claims tracked across dashboards</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="30" data-suffix="%+">30%+</span>
+          <span class="stat__label">improvement in fraud reporting accuracy</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="6" data-suffix=" yrs">6 yrs</span>
+          <span class="stat__label">across analytics, risk &amp; technology consulting</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker"><span>01</span> About</p>
+          <h2 class="section__title">Where finance, data, and technology <span class="serif">meet.</span></h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__copy reveal">
+            <p class="about__lead">
+              I'm happiest in the space between the numbers and the decisions they drive — translating
+              messy data into something leaders can act on.
+            </p>
+            <p>
+              Most recently, I was a <strong>Business Intelligence Analyst at Navy Federal Credit Union</strong>,
+              the nation's largest credit union, where I built the dashboards and metrics behind its card-fraud
+              strategy — work that helped improve detection and bring fraud losses under $100M in FY2025.
+            </p>
+            <p>
+              Before that, I spent three years as a <strong>Senior Technology Consultant at EY</strong>, advising
+              large banking, mortgage, and education clients on enterprise risk, financial forecasting,
+              internal controls, and data operating models.
+            </p>
+            <p>
+              Today I'm pursuing my <strong>MBA at the Yale School of Management</strong> as a recipient of the
+              Ray and Linda Quinlan Alumni Fund Scholarship, and I'm active in the Consulting and Technology Clubs,
+              the Consortium, Student Government, the Golub Capital Consulting Fellows Program, and Club Rugby.
+            </p>
+            <p>
+              Next, I want to bring that mix of analytics, risk, and execution to <strong>strategy &amp; operations
+              or product management in fintech</strong> — building the products and processes that make financial
+              services faster, safer, and easier to use.
+            </p>
+          </div>
+
+          <aside class="facts card reveal" style="--d:120ms" aria-label="Quick facts">
+            <dl>
+              <div><dt>Currently</dt><dd>MBA Candidate, Yale SOM</dd></div>
+              <div><dt>Based in</dt><dd>New Haven, CT</dd></div>
+              <div><dt>Previously</dt><dd>Navy Federal · EY</dd></div>
+              <div><dt>Next chapter</dt><dd>Fintech strategy, ops &amp; product</dd></div>
+              <div><dt>Undergrad</dt><dd>Maryland Smith, Finance &amp; IS</dd></div>
+              <div><dt>Class of</dt><dd>2028</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker"><span>02</span> Experience</p>
+          <h2 class="section__title">Six years of turning data into <span class="serif">decisions.</span></h2>
+        </div>
+
+        <div class="timeline">
+          <article class="job card reveal">
+            <header class="job__head">
+              <div class="job__logo job__logo--nfcu" aria-hidden="true">NF</div>
+              <div class="job__titles">
+                <h3 class="job__title">Business Intelligence Analyst</h3>
+                <p class="job__org">Navy Federal Credit Union</p>
+              </div>
+              <div class="job__when">
+                <strong>2023 — 2026</strong>
+                Vienna, VA
+              </div>
+            </header>
+            <ul class="job__points">
+              <li>Built and maintained <strong>10+ Power BI dashboards</strong> tracking card-fraud KPIs across 1M+ credit and debit claims and $4B+ in annual exposure — growing reporting coverage <strong>25% YoY</strong>.</li>
+              <li>Raised reporting accuracy by <strong>30%+</strong> by enhancing fraud reporting products and key fraud metrics, driving business and technical process improvements.</li>
+              <li>Developed card-claims productivity metrics on Azure cloud data, lifting member satisfaction <strong>20%</strong> and helping reduce fraud losses <strong>15%</strong> to under $100M in FY2025.</li>
+              <li>Delivered 15+ recurring reports and 100+ ad-hoc analyses to evaluate 100+ Visa fraud detection rules, contributing to a <strong>10% YoY</strong> improvement in detection.</li>
+              <li>Mentored 3 junior analysts, reviewing deliverables and sharing fraud analytics expertise.</li>
+            </ul>
+            <ul class="tags">
+              <li>Power BI</li><li>Azure</li><li>Fraud Analytics</li><li>KPI Design</li><li>Mentorship</li>
+            </ul>
+          </article>
+
+          <article class="job card reveal">
+            <header class="job__head">
+              <div class="job__logo job__logo--ey" aria-hidden="true">EY</div>
+              <div class="job__titles">
+                <h3 class="job__title">Senior Technology Consultant</h3>
+                <p class="job__org">Ernst &amp; Young (EY)</p>
+              </div>
+              <div class="job__when">
+                <strong>2020 — 2023</strong>
+                McLean, VA
+              </div>
+            </header>
+            <ul class="job__points">
+              <li>Built <strong>3 Excel-based risk aggregation models</strong> from 50K+ risk data points to assess and prioritize high-impact enterprise risks for a large mortgage lender.</li>
+              <li>Advanced financial planning and forecasting metrics for a large banking client, projecting <strong>~$12M</strong> in year-end costs to support executive decision-making.</li>
+              <li>Designed a target-state operating model for a new data remediation process, managing <strong>3.5K+ data issues</strong> in a centralized tool.</li>
+              <li>Assessed <strong>15 key internal controls</strong> and walked through risk-control process flows with business owners to support SEC financial reporting compliance for a large education client.</li>
+            </ul>
+            <ul class="tags">
+              <li>Enterprise Risk</li><li>Financial Forecasting</li><li>Operating Models</li><li>Internal Controls</li><li>Excel Modeling</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker"><span>03</span> Education</p>
+          <h2 class="section__title">Where I've <span class="serif">learned.</span></h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card card reveal" style="--school:#4a7fd4">
+            <div class="edu-card__top">
+              <span class="edu-card__year"><i></i>Class of 2028</span>
+              <span>New Haven, CT</span>
+            </div>
+            <h3>Yale School of Management</h3>
+            <p class="edu-card__degree">Master of Business Administration (MBA)</p>
+            <p class="honor">
+              <svg class="i"><use href="#i-award"/></svg>
+              Ray and Linda Quinlan Yale SOM Alumni Fund Scholarship
+            </p>
+            <ul class="tags">
+              <li>Consulting Club</li><li>Technology Club</li><li>Consortium</li>
+              <li>Student Government</li><li>Golub Capital Consulting Fellows</li><li>Club Rugby</li>
+            </ul>
+          </article>
+
+          <article class="edu-card card reveal" style="--d:100ms; --school:#e21833">
+            <div class="edu-card__top">
+              <span class="edu-card__year"><i></i>Class of 2019</span>
+              <span>College Park, MD</span>
+            </div>
+            <h3>University of Maryland</h3>
+            <p class="edu-card__degree">Robert H. Smith School of Business<br />B.S., Finance &amp; Information Systems</p>
+            <p class="honor">
+              <svg class="i"><use href="#i-award"/></svg>
+              Chatham Academic Scholarship
+            </p>
+            <ul class="tags">
+              <li>International Economics Finance Society</li><li>Intramural Basketball Captain</li><li>SmithPeers Mentor</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker"><span>04</span> Toolkit</p>
+          <h2 class="section__title">The tools I <span class="serif">reach for.</span></h2>
+        </div>
+
+        <div class="skills-grid" data-stagger>
+          <div class="skill-group card reveal">
+            <div class="skill-group__icon"><svg class="i"><use href="#i-chart"/></svg></div>
+            <h3>Data &amp; Analytics</h3>
+            <ul class="chips"><li>SQL</li><li>Python</li><li>Power BI</li><li>Tableau</li></ul>
+          </div>
+          <div class="skill-group card reveal">
+            <div class="skill-group__icon"><svg class="i"><use href="#i-cloud"/></svg></div>
+            <h3>Cloud &amp; Dev</h3>
+            <ul class="chips"><li>Azure Cloud</li><li>GitHub</li></ul>
+          </div>
+          <div class="skill-group card reveal">
+            <div class="skill-group__icon"><svg class="i"><use href="#i-sparkles"/></svg></div>
+            <h3>AI Tools</h3>
+            <ul class="chips"><li>Claude</li><li>Copilot</li><li>Codex</li></ul>
+          </div>
+          <div class="skill-group card reveal">
+            <div class="skill-group__icon"><svg class="i"><use href="#i-briefcase"/></svg></div>
+            <h3>Business Tools</h3>
+            <ul class="chips"><li>Excel</li><li>PowerPoint</li><li>SharePoint</li></ul>
+          </div>
+        </div>
+
+        <div class="certs" data-stagger>
+          <div class="cert card reveal">
+            <div class="cert__badge"><svg class="i"><use href="#i-shield"/></svg></div>
+            <div>
+              <h4>Microsoft Azure Fundamentals</h4>
+              <p>AZ-900 · Microsoft</p>
+            </div>
+          </div>
+          <div class="cert card reveal">
+            <div class="cert__badge"><svg class="i"><use href="#i-users"/></svg></div>
+            <div>
+              <h4>Certified Peer Counselor</h4>
+              <p>Empower Work</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BEYOND WORK ============ -->
+    <section class="section" id="beyond">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker"><span>05</span> Beyond Work</p>
+          <h2 class="section__title">Off the <span class="serif">clock.</span></h2>
+        </div>
+
+        <div class="interests" data-stagger>
+          <div class="interest card reveal">
+            <div class="interest__icon"><svg class="i"><use href="#i-ball"/></svg></div>
+            <div>
+              <h3>NBA Trading Cards</h3>
+              <p>Where my love of basketball meets a collector's eye for value.</p>
+            </div>
+          </div>
+          <div class="interest card reveal">
+            <div class="interest__icon"><svg class="i"><use href="#i-globe"/></svg></div>
+            <div>
+              <h3>International Travel</h3>
+              <p>Collecting passport stamps, new cuisines, and new perspectives.</p>
+            </div>
+          </div>
+          <div class="interest card reveal">
+            <div class="interest__icon"><svg class="i"><use href="#i-coin"/></svg></div>
+            <div>
+              <h3>Cryptocurrency</h3>
+              <p>Following how digital assets are reshaping the future of finance.</p>
+            </div>
+          </div>
+          <div class="interest card reveal">
+            <div class="interest__icon"><svg class="i"><use href="#i-dumbbell"/></svg></div>
+            <div>
+              <h3>Weightlifting</h3>
+              <p>Early mornings, steady progress, and a good training plan.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="giving reveal">
+          <h3 class="giving__title"><svg class="i"><use href="#i-heart"/></svg> Giving back</h3>
+          <ul class="giving__list">
+            <li><span>Capital Food Bank</span><em>Volunteer</em></li>
+            <li><span>Empower Work</span><em>Certified Peer Counselor</em></li>
+            <li><span>One Degree</span><em>Volunteer</em></li>
+            <li><span>EY Family Circles</span><em>Volunteer</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="container contact__inner">
+        <p class="kicker kicker--center reveal"><span>06</span> Contact</p>
+        <h2 class="contact__title reveal">Let's <span class="serif gradient-text">connect.</span></h2>
+        <p class="contact__lede reveal">
+          Whether it's fintech strategy, product, payments and fraud, or trading cards — I'm always up for a good conversation.
+          Email is the fastest way to reach me.
+        </p>
+
+        <div class="contact__links" data-stagger>
+          <a class="contact-link card reveal" href="mailto:abishek.suresh@yale.edu">
+            <span class="contact-link__icon"><svg class="i"><use href="#i-mail"/></svg></span>
+            <span class="contact-link__label">Email</span>
+            <span class="contact-link__value">abishek.suresh@yale.edu <svg class="i"><use href="#i-arrow-up-right"/></svg></span>
+          </a>
+          <a class="contact-link card reveal" href="https://www.linkedin.com/in/abisheknsuresh/" target="_blank" rel="noopener">
+            <span class="contact-link__icon"><svg class="i"><use href="#i-linkedin"/></svg></span>
+            <span class="contact-link__label">LinkedIn</span>
+            <span class="contact-link__value">Connect with me <svg class="i"><use href="#i-arrow-up-right"/></svg></span>
+          </a>
+          <a class="contact-link card reveal" href="assets/Abishek_Suresh_Resume.pdf" target="_blank" rel="noopener">
+            <span class="contact-link__icon"><svg class="i"><use href="#i-file"/></svg></span>
+            <span class="contact-link__label">Résumé</span>
+            <span class="contact-link__value">View PDF <svg class="i"><use href="#i-arrow-up-right"/></svg></span>
+          </a>
+        </div>
+
+        <button class="copy-btn reveal" id="copyEmail" type="button" data-email="abishek.suresh@yale.edu">
+          <svg class="i icon-copy"><use href="#i-copy"/></svg>
+          <svg class="i icon-check"><use href="#i-check"/></svg>
+          <span>Copy email address</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Abishek Suresh</p>
+      <a href="#top" class="footer__top">Back to top <svg class="i"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
